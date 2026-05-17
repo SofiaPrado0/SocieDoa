@@ -1,7 +1,5 @@
 # SocieDoa
 
-SocieDoa é uma aplicação React construída com TypeScript e Vite. Ela conecta empresas a projetos sociais e ONGs, oferecendo uma plataforma para doações responsáveis, visibilidade de parcerias e cadastro de empresas.
-
 ## Tecnologias
 
 - React
